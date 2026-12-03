@@ -1,6 +1,16 @@
 # skills-launch
 
-维护上游 Skill 原版与当前使用的精简 Skill。
+> **已迁移提示**：本仓库的 Agent Skills 与工程规范已精简重构，并整体合并至统一单仓库 **[zhangqian-silk/silk-hub](https://github.com/zhangqian-silk/silk-hub)**，作为新设备初始化体系的一部分持续维护：
+>
+> - 精选 Skills（`engineering-quality`、`frontend-design`、`web-verification`）：[`launch/skills/`](https://github.com/zhangqian-silk/silk-hub/tree/master/launch/skills)
+> - 通用全局工程规则模板：[`launch/config/global-agents-rules.md`](https://github.com/zhangqian-silk/silk-hub/blob/master/launch/config/global-agents-rules.md)
+> - 使用指南与多端同步（`python3 launch/tools/envctl.py skills status / sync`）：[Agent Skills 与工程规范](https://zhangqian-silk.github.io/silk-hub/launch/Skills.html)
+>
+> 本仓库仅作为历史记录保留，不再接收新 Skill 更新。
+
+---
+
+维护上游 Skill 原版与历史版本 Skill（已迁移至 [silk-hub](https://github.com/zhangqian-silk/silk-hub)）。
 
 ## 目录
 
